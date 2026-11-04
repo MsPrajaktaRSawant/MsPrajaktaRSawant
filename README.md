@@ -80,7 +80,6 @@ SRM College, Kudal | University of Mumbai | 2019–2022
 
 * AI and LLM Applications
 * Python Automation
-* Full-Stack Development
 * API Integration
 * Workflow Automation
 * Backend Development
