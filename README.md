@@ -1,88 +1,136 @@
 # 👋 Hi, I'm Prajakta Sawant
 
-### Software Engineer | Python Automation | Full-Stack Developer | AI Enthusiast
+### AI Engineer | Python Developer | Generative AI Enthusiast
 
-I am a Software Engineer with **4 years of experience in the IT industry**, specializing in **Python automation, API integration, full-stack development, and AI-enabled applications**.
+📍 Pune, India
 
-I enjoy building scalable software solutions, automating business workflows, integrating APIs, and developing end-to-end applications. My experience includes working across frontend, backend, databases, automation, testing, debugging, and AI-powered features.
+Software Engineer with **4 years of IT experience** in Python development, automation, API integration, and application development. Hands-on project experience in **Generative AI, LLMs, RAG, NLP, embeddings, and semantic search**. Passionate about building intelligent applications, automating workflows, and exploring emerging AI technologies.
+
+📧 Email: sawantprajakta1616@gmail.com  
+🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/prajakta-r-sawant/)  
+💻 GitHub: [Explore my projects](https://github.com/MsPrajaktaRSawant)  
+🌐 Portfolio: [Visit my portfolio](https://portfolio-1bqk.onrender.com/)
+
+---
 
 ## 🚀 Technical Skills
 
-**Languages:** Python, SQL, JavaScript
+**Programming:** Python, SQL, JavaScript
+
+**Generative AI & LLM:** LLM Applications, RAG, NLP, Prompt Engineering, Embeddings, Vector Search, AI Agents, Tool Calling
+
+**Backend & APIs:** FastAPI, REST APIs, API Integration, Pydantic
 
 **Frontend:** React.js, HTML, CSS, Bootstrap
 
-**Backend & APIs:** Node.js, REST APIs, API Integration, Async Programming
+**AI & Data Libraries:** Pandas, NumPy, Sentence Transformers, Streamlit
 
-**Databases:** PostgreSQL, MySQL, MongoDB
+**Databases & Vector Storage:** PostgreSQL, MySQL, MongoDB, pgvector, FAISS
 
-**Data & AI:** Pandas, NumPy, Streamlit, LLM Applications, AI-Enabled Applications, Prompt Engineering, Gen AI, LangChain, LagGraph, RAG
+**AI Assistants & Coding Tools:** Claude, Google Gemini, GitHub Copilot
 
-**Tools & Practices:** Git, Linux, Agile, SDLC, Testing, Debugging, Automation, SAP ERP
+**Deployment & Tools:** Docker, Git, GitHub, Linux, n8n
 
-## 💼 Experience
+---
 
-### Software Developer | AdNav Solutions
+## 💼 Professional Experience
 
-📍 Kudal | Jul 2026 – Oct 2026
+### Software Developer Intern | AdNav Solutions
+📍 Kudal, India | Jul 2026 – Oct 2026
 
-* Developing full-stack applications using **React.js, Node.js, and MySQL**.
-* Building and integrating APIs to support application functionality.
-* Contributing to frontend, backend, database, and AI-powered features.
-* Working on **AI integration, prompt engineering, and workflow automation**.
-* Participating in testing, debugging, optimization, and end-to-end software development.
+- Developed applications using React.js, Python, and MySQL, contributing to application development and API integration.
+- Designed and integrated REST APIs for application functionality, third-party integrations, and business workflows.
+- Worked on Generative AI and LLM integration using prompt engineering and context-aware workflows.
+- Explored RAG, context management, and AI-driven information retrieval for intelligent application features.
+- Contributed to testing, debugging, performance optimization, and application deployment.
+
+### Analyst – Software Engineer A4 | Capgemini Technology Services India Ltd.
+📍 Navi Mumbai, India | Aug 2022 – May 2026
+
+- Developed Python automation workflows to reduce repetitive tasks and improve operational efficiency.
+- Built backend solutions for data processing, validation, reporting, and workflow automation.
+- Managed software development activities across requirements, development, testing, deployment, and production support.
+- Collaborated with business and technical teams to troubleshoot issues and deliver automation solutions.
+
+---
 
 ## 🚀 Featured Projects
 
 ### 🤖 AI Spark – AI Engineering Tutor
 
-**Tech Stack:** Python, Streamlit, Groq API, Sentence Transformers, FAISS, PyPDF, NLP, RAG
+**Python | Streamlit | Groq API | Sentence Transformers | FAISS | PyPDF | RAG**
 
-An AI-powered conversational chatbot designed to help users learn AI Engineering concepts by answering questions from multiple PDF learning resources.
+An AI-powered conversational tutor that helps users learn AI Engineering concepts by answering questions from multiple PDF learning resources.
 
-* Developed an interactive AI tutoring chatbot using Python and Streamlit with real-time streaming responses.
-* Implemented a **Retrieval-Augmented Generation (RAG)** pipeline to extract, process, and retrieve relevant information from multiple PDF documents.
-* Used **Sentence Transformers** to generate text embeddings and **FAISS** for semantic search and efficient document retrieval.
-* Integrated the **Groq API (Llama/LLM inference)** to generate context-aware answers grounded in retrieved PDF content.
-* Implemented conversational memory to support contextual follow-up questions and improve the learning experience.
+- Developed an interactive AI chatbot using Python and Streamlit with real-time streaming responses.
+- Built a RAG pipeline to extract, process, and retrieve relevant information from multiple PDF documents.
+- Generated semantic embeddings using Sentence Transformers and implemented similarity search using FAISS.
+- Integrated Groq API with `openai/gpt-oss-120b` to generate context-aware answers using retrieved document content.
+- Implemented conversational memory to support contextual follow-up questions.
 
-### 📈 Indian Stock Market Analysis Dashboard
+🔗 **[GitHub Repository](YOUR_AI_SPARK_REPOSITORY_URL)**
 
-**Tech Stack:** Python, Streamlit, Pandas, NumPy, Plotly, yfinance
+### 📈 Indian Stock Market Investor
 
-An interactive dashboard for analyzing Indian stock market performance and historical market data.
+**Python | Streamlit | Pandas | NumPy | Plotly | yfinance**
 
-* Analyzes stock prices and trading volume.
-* Provides customizable moving average analysis.
-* Generates automated buy/sell signals.
-* Visualizes price trends, market movements, and trading activity.
+An interactive dashboard for analyzing Indian stock market performance, historical prices, and trading activity.
+
+- Developed a stock market dashboard to analyze stock performance and trading volumes.
+- Integrated yfinance to retrieve historical data for multiple Indian stocks.
+- Implemented customizable moving averages and automated buy/sell signals.
+- Created interactive Plotly visualizations for price trends and market behavior.
+
+🔗 **[GitHub Repository](YOUR_STOCK_PROJECT_REPOSITORY_URL)**
 
 ### 🌐 Personal Portfolio Website
 
-**Tech Stack:** React.js, Vite, Bootstrap, JavaScript, HTML, CSS
+**React.js | Vite | n8n | Bootstrap | JavaScript | HTML | CSS**
 
-A responsive portfolio website showcasing my professional experience, technical skills, and personal projects.
+A responsive portfolio website showcasing professional experience, technical skills, and development projects.
 
-* Built reusable React components.
-* Implemented responsive navigation and layouts.
-* Optimized the development workflow using Vite.
-* Designed for a smooth experience across desktop and mobile devices.
+- Developed a responsive portfolio website using React.js and Bootstrap.
+- Built reusable UI components and responsive navigation.
+- Used Vite for an efficient development and build workflow.
+- Integrated n8n into the portfolio workflow.
+
+🔗 **[Live Portfolio](YOUR_PORTFOLIO_URL)**
+
+---
 
 ## 🎓 Education
 
-🎓 **Master of Computer Application (MCA)**
-Abhinav College, Pune | University of Pune | 2024–2026
+**Master of Computer Applications (MCA)**  
+Abhinav Education Society's Institute of Management and Research, Pune  
+University of Pune | 2024–2026 | CGPA: 7.84
 
-🎓 **B.Sc. in Information Technology**
-SRM College, Kudal | University of Mumbai | 2019–2022
+**Bachelor of Science in Information Technology**  
+Sant Rawool Maharaj Mahavidyalay, Kudal  
+University of Mumbai | 2019–2022 | CGPA: 9.28
+
+---
+
+## 📜 Certifications
+
+- SQL Fundamentals for Data Analysts – Coursera
+- Programming Foundations with JavaScript, HTML and CSS – Coursera
+- Power BI Certification – Udemy
+
+---
 
 ## 🌱 Currently Exploring
 
-* AI and LLM Applications
-* Python Automation
-* API Integration
-* Workflow Automation
-* Backend Development
-* Scalable Software Architecture
+- Generative AI and LLM Applications
+- Advanced RAG and Vector Databases
+- AI Agents and Agentic Workflows
+- LangChain and LangGraph
+- AI Application Development
+- Python Automation and Backend Engineering
 
-💡 *I am passionate about building practical software solutions, automating repetitive workflows, and exploring how AI can improve modern applications.*
+---
+
+### 💡 What I Enjoy
+
+Building practical software solutions, automating repetitive business processes, integrating intelligent AI capabilities, and continuously learning emerging technologies.
+
+**Let's connect and build something impactful!** 🚀
