@@ -2,7 +2,7 @@
 
 ### Software Engineer | Python Automation | Full-Stack Developer | AI Enthusiast
 
-I am a Software Engineer with **3.5+ years of experience in the IT industry**, specializing in **Python automation, API integration, full-stack development, and AI-enabled applications**.
+I am a Software Engineer with **4 years of experience in the IT industry**, specializing in **Python automation, API integration, full-stack development, and AI-enabled applications**.
 
 I enjoy building scalable software solutions, automating business workflows, integrating APIs, and developing end-to-end applications. My experience includes working across frontend, backend, databases, automation, testing, debugging, and AI-powered features.
 
@@ -22,9 +22,9 @@ I enjoy building scalable software solutions, automating business workflows, int
 
 ## 💼 Experience
 
-### Software Developer Intern | AdNav Solutions
+### Software Developer | AdNav Solutions
 
-📍 Kudal | Jul 2026 – Present
+📍 Kudal | Jul 2026 – Oct 2026
 
 * Developing full-stack applications using **React.js, Node.js, and MySQL**.
 * Building and integrating APIs to support application functionality.
@@ -33,6 +33,18 @@ I enjoy building scalable software solutions, automating business workflows, int
 * Participating in testing, debugging, optimization, and end-to-end software development.
 
 ## 🚀 Featured Projects
+
+### 🤖 AI Spark – AI Engineering Tutor
+
+**Tech Stack:** Python, Streamlit, Groq API, Sentence Transformers, FAISS, PyPDF, NLP, RAG
+
+An AI-powered conversational chatbot designed to help users learn AI Engineering concepts by answering questions from multiple PDF learning resources.
+
+* Developed an interactive AI tutoring chatbot using Python and Streamlit with real-time streaming responses.
+* Implemented a **Retrieval-Augmented Generation (RAG)** pipeline to extract, process, and retrieve relevant information from multiple PDF documents.
+* Used **Sentence Transformers** to generate text embeddings and **FAISS** for semantic search and efficient document retrieval.
+* Integrated the **Groq API (Llama/LLM inference)** to generate context-aware answers grounded in retrieved PDF content.
+* Implemented conversational memory to support contextual follow-up questions and improve the learning experience.
 
 ### 📈 Indian Stock Market Analysis Dashboard
 
