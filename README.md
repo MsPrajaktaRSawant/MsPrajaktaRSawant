@@ -1,11 +1,22 @@
-<h1 align="center">Hi, I'm Prasad Sawant 👋</h1>
+<h1 align="center">Hi, I'm Prajakta Sawant 👋</h1>
 
 <h3 align="center">
-AI Engineer | RAG, LangGraph Agents, MCP, n8n | Python, FastAPI, PostgreSQL
+AI Engineer | RAG, LangGraph Agents, n8n | Python, FastAPI, PostgreSQL
 </h3>
 
-📍 Pune, India
+<p align="center">
+  <a href="https://portfolio-1bqk.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/prajakta-r-sawant">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:sawantprajakta1616@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
+---
 Software Engineer with **4 years of IT experience** in Python development, automation, API integration, and application development. Hands-on project experience in **Generative AI, LLMs, RAG, NLP, embeddings, and semantic search**. Passionate about building intelligent applications, automating workflows, and exploring emerging AI technologies.
 
 📧 Email: sawantprajakta1616@gmail.com  
