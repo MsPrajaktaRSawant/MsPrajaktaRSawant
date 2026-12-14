@@ -1,6 +1,8 @@
-# 👋 Hi, I'm Prajakta Sawant
+<h1 align="center">Hi, I'm Prasad Sawant 👋</h1>
 
-### AI Engineer | Python Developer | Generative AI Enthusiast
+<h3 align="center">
+AI Engineer | RAG, LangGraph Agents, MCP, n8n | Python, FastAPI, PostgreSQL
+</h3>
 
 📍 Pune, India
 
