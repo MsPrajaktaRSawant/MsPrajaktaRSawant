@@ -145,13 +145,29 @@ A responsive portfolio website showcasing professional experience, technical ski
 
 ## 🎓 Education
 
-**Master of Computer Applications (MCA)**  
-Abhinav Education Society's Institute of Management and Research, Pune  
-University of Pune | 2024–2026 | CGPA: 7.84
+### Master of Computer Applications (MCA)
 
-**Bachelor of Science in Information Technology**  
-Sant Rawool Maharaj Mahavidyalay, Kudal  
-University of Mumbai | 2019–2022 | CGPA: 9.28
+**Abhinav Education Society's Institute of Management and Research, Pune**
+
+University of Pune | 2024–2026 | **CGPA: 7.84**
+
+- Programming and Software Development
+- Database Management Systems
+- Web Technologies
+- Data Structures and Algorithms
+- Artificial Intelligence and Machine Learning
+
+### Bachelor of Science in Information Technology (BSc IT)
+
+**Sant Rawool Maharaj Mahavidyalay, Kudal**
+
+University of Mumbai | 2019–2022 | **CGPA: 9.28**
+
+- Programming and Object-Oriented Concepts
+- Database Management Systems
+- Web Development
+- Computer Networks
+- Software Engineering
 
 ---
 
