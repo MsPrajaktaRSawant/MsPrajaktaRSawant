@@ -22,23 +22,11 @@ Software Engineer with **4 years of IT experience** in Python development, autom
 
 ## 🚀 Technical Skills
 
-**Programming:** Python, SQL, JavaScript
+### Programming Languages
 
-**Generative AI & LLM:** LLM Applications, RAG, NLP, Prompt Engineering, Embeddings, Vector Search, AI Agents, Tool Calling
-
-**Backend & APIs:** FastAPI, REST APIs, API Integration, Pydantic
-
-**Frontend:** React.js, HTML, CSS, Bootstrap
-
-**AI & Data Libraries:** Pandas, NumPy, Sentence Transformers, Streamlit
-
-**Databases & Vector Storage:** PostgreSQL, MySQL, MongoDB, pgvector, FAISS
-
-**AI Assistants & Coding Tools:** Claude, Google Gemini, GitHub Copilot
-
-**Deployment & Tools:** Docker, Git, GitHub, Linux, n8n
-
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)---
 
 ## 💼 Professional Experience
 
