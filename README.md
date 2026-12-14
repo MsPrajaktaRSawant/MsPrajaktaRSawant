@@ -84,25 +84,21 @@ Software Engineer with **4 years of IT experience** in Python development, autom
 
 ## 💼 Professional Experience
 
-### Software Developer Intern | AdNav Solutions
-📍 Kudal, India | Jul 2026 – Oct 2026
+### 🚀 Software Developer | AdNav Solutions
+📍 Kudal, India &nbsp;·&nbsp; Jul 2026 – Oct 2026
 
-- Developed applications using React.js, Python, and MySQL, contributing to application development and API integration.
-- Designed and integrated REST APIs for application functionality, third-party integrations, and business workflows.
-- Worked on Generative AI and LLM integration using prompt engineering and context-aware workflows.
-- Explored RAG, context management, and AI-driven information retrieval for intelligent application features.
-- Contributed to testing, debugging, performance optimization, and application deployment.
+- Built applications using **React.js, Python, and MySQL**, contributing to full-stack development and API integration.
+- Developed **REST APIs** and integrated Generative AI/LLM features using prompt engineering and context-aware workflows.
+- Explored **RAG and AI-driven information retrieval**, contributing to testing, debugging, and deployment.
 
-### Analyst – Software Engineer A4 | Capgemini Technology Services India Ltd.
-📍 Navi Mumbai, India | Aug 2022 – May 2026
+### 💻 Analyst – Software Engineer A4 | Capgemini
+📍 Navi Mumbai, India &nbsp;·&nbsp; Aug 2022 – May 2026
 
-- Developed Python automation workflows to reduce repetitive tasks and improve operational efficiency.
-- Built backend solutions for data processing, validation, reporting, and workflow automation.
-- Managed software development activities across requirements, development, testing, deployment, and production support.
-- Collaborated with business and technical teams to troubleshoot issues and deliver automation solutions.
+- Developed **Python automation workflows** to streamline repetitive tasks and improve operational efficiency.
+- Built backend solutions for **data processing, validation, reporting, and workflow automation**.
+- Managed development, testing, deployment, and production support in collaboration with cross-functional teams.
 
 ---
-
 ## 🚀 Featured Projects
 
 ### 🤖 AI Spark – AI Engineering Tutor
