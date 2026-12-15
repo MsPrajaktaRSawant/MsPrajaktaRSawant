@@ -176,7 +176,7 @@ University of Mumbai | 2019–2022 | **CGPA: 9.28**
 - SQL Fundamentals for Data Analysts – Coursera
 - Programming Foundations with JavaScript, HTML and CSS – Coursera
 - Power BI Certification – Udemy
-
+  
 ---
 
 ## 🌱 Currently Exploring
