@@ -20,7 +20,7 @@ Software Engineer with **4 years of IT experience** in Python development, autom
 
 ---
 
-## 🚀 Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
