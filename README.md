@@ -4,7 +4,7 @@
 AI Engineer | RAG, LangGraph Agents, n8n | Python, FastAPI, PostgreSQL
 </h3>
 
-Software Engineer with **3.9 years of IT experience** in Python development, automation, API integration, and application development. Hands-on project experience in **Generative AI, LLMs, RAG, NLP, embeddings, and semantic search**. Passionate about building intelligent applications, automating workflows, and exploring emerging AI technologies.
+Software Engineer in Python development, automation, API integration, and application development. Hands-on project experience in **Generative AI, LLMs, RAG, NLP, embeddings, and semantic search**. Passionate about building intelligent applications, automating workflows, and exploring emerging AI technologies.
 
 <p align="center">
   <a href="https://portfolio-1bqk.onrender.com">
