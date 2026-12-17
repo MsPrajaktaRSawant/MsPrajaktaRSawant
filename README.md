@@ -128,19 +128,6 @@ An interactive dashboard for analyzing Indian stock market performance, historic
 
 🔗 **[GitHub Repository](YOUR_STOCK_PROJECT_REPOSITORY_URL)**
 
-### 🌐 Personal Portfolio Website
-
-**React.js | Vite | n8n | Bootstrap | JavaScript | HTML | CSS**
-
-A responsive portfolio website showcasing professional experience, technical skills, and development projects.
-
-- Developed a responsive portfolio website using React.js and Bootstrap.
-- Built reusable UI components and responsive navigation.
-- Used Vite for an efficient development and build workflow.
-- Integrated n8n into the portfolio workflow.
-
-🔗 **[Live Portfolio](YOUR_PORTFOLIO_URL)**
-
 ---
 
 ## 🎓 Education
