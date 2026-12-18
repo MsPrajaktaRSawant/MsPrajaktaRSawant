@@ -7,7 +7,7 @@ AI Engineer | RAG, LangGraph Agents, n8n | Python, FastAPI, PostgreSQL
 Software Engineer in Python development, automation, API integration, and application development. Hands-on project experience in **Generative AI, LLMs, RAG, NLP, embeddings, and semantic search**. Passionate about building intelligent applications, automating workflows, and exploring emerging AI technologies.
 
 <p align="center">
-  <a href="https://portfolio-1bqk.onrender.com">
+  <a href="https://portfolio.prajaktasawant.space">
     <img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/prajakta-r-sawant">
