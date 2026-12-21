@@ -183,7 +183,7 @@ Building practical software solutions, automating repetitive business processes,
 **Let's connect and build something impactful!** 🚀
 
 <!-- DAILY-START -->
-Generative AI Engineer with about 3.5 years of IT experience, building LLM-powered applications, RAG pipelines, AI agents and workflow automations. Hands-on with Python, FastAPI, Gemini, LangGraph, PostgreSQL, YOLO and n8n. Currently focused on automating real business workflows with n8n and AI.
+Generative AI Engineer with about 3.5 years of IT experience, building LLM-powered applications, RAG pipelines, AI agents and workflow automations. Hands-on with Python, FastAPI, Gemini, LangGraph, PostgreSQL, YOLO and n8n. Currently focused on working with Gemini and computer vision (YOLO) models.
 
-<sub>Last updated: 20 Dec 2026</sub>
+<sub>Last updated: 21 Dec 2026</sub>
 <!-- DAILY-END -->
